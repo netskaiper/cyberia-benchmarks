@@ -1,5 +1,5 @@
 # cyberia-benchmarks
-	Capturing and documenting iterative hardware upgrades on my main gaming rig Cyberia
+	Capturing and analyzing iterative hardware upgrades on my main gaming rig Cyberia
 # Current specs
 # Hardware
 	# Intel Core i7 10700k | Core Stepping: Q0/G1
