@@ -17,6 +17,7 @@
 	# RivaTuner Statistics Server 7.3.7
 	# Davinci Resolve 21.2.2 Build 9
 	# Ollama Qwen 2.5 7B
+	# hashcat v8.1.0
 	# GPU-Z 2.71.0
 	# CPU-Z 3.02.0.x64
 	# All benchmarked games updated to latest version (Maintain same version between hardware/software changes)
