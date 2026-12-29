@@ -16,6 +16,7 @@
 	# AMD Driver Vers: 32.0.21045.35002 (Adrenalin 26.12.1) / Win 11 64
 	# RivaTuner Statistics Server 7.3.7
 	# Davinci Resolve 21.2.2 Build 9
+	# Ollama Qwen 2.5 7B
 	# GPU-Z 2.71.0
 	# CPU-Z 3.02.0.x64
 	# All benchmarked games updated to latest version (Maintain same version between hardware/software changes)
